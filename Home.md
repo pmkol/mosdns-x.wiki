@@ -1,10 +1,12 @@
-# Mosdns-x
+# Mosdns-x Wiki
 
-版本: dev
+版本: [v25.08.11](https://github.com/pmkol/mosdns-x/releases/tag/v25.08.11)
 
 ## 功能概述
 
 Mosdns-x 是一个插件化的 DNS 转发器。用户可以按需拼接插件，定制自己的 DNS 处理逻辑。
+
+---
 
 ## 插件概述
 
@@ -25,11 +27,26 @@ Mosdns-x 是一个插件化的 DNS 转发器。用户可以按需拼接插件，
   * `padding`: 将加密 DNS 的报文填充至固定长度，防止流量分析。
   * `bufsize`: 修改请求的 EDNS0 的 UDP Size。防止 UDP 碎片。
   * `arbitrary`: 面向高级用户。可以手动构建包含任意记录的应答。
-  * `reverse_lookup` : 可通过 IP 反查经过 mosdns 处理的域名。支持处理 PTR 请求，支持通过 HTTP 接口查询。
+  * `reverse_lookup` : 可通过 IP 反查经过 Mosdns-x 处理的域名。支持处理 PTR 请求，支持通过 HTTP 接口查询。
   * `client_limiter`: 限制客户端的最大 QPS。
 * 动态路由
   * `ipset`: 将应答 IP 写入 ipset。
   * `nftset`: 将应答 IP 写入 nftables。
+
+插件详细说明在
+[插件及其参数](https://github.com/pmkol/mosdns-x/wiki/%E6%8F%92%E4%BB%B6%E5%8F%8A%E5%85%B6%E5%8F%82%E6%95%B0)
+
+还可以添加自己编写的插件到 Mosdns-x 内。详见
+[新插件编写](https://github.com/pmkol/mosdns-x/wiki/%E6%96%B0%E6%8F%92%E4%BB%B6%E7%BC%96%E5%86%99)
+
+---
+
+## 如何配置
+
+配置说明和示例，详见
+[配置说明](https://github.com/pmkol/mosdns-x/wiki/Mosdns%E2%80%90x-%E9%85%8D%E7%BD%AE%E8%AF%B4%E6%98%8E)
+
+---
 
 ## 如何使用
 
@@ -43,7 +60,7 @@ Mosdns-x 还附带一些常用小工具命令。
 
 * probe 可以探测 TCP/TLS 服务器是否支持连接复用，pipeline 连接复用，空闲连接保持时间。
 * config 可以生成 yaml 配置文件模板，转换配置文件格式。
-* service 可以将 mosdns 安装成系统服务。
+* service 可以将 Mosdns-x 安装成系统服务。
 
 详见各个子命令的帮助。
 
@@ -54,7 +71,7 @@ mosdns probe -h
 
 ### 安装至系统服务
 
-mosdns service 是一个简单的系统服务管理工具。可将 mosdns 安装成系统服务实现自启。需要管理员或 root 权限。理论上可用于 Windows XP+, Linux/(systemd | Upstart | SysV), 和 OSX/Launchd 平台。Windows，Ubuntu，Debian 实测可用。Openwrt 不可用。
+mosdns service 是一个简单的系统服务管理工具。可将 Mosdns-x 安装成系统服务实现自启。需要管理员或 root 权限。理论上可用于 Windows XP+, Linux/(systemd | Upstart | SysV), 和 OSX/Launchd 平台。Windows，Ubuntu，Debian 实测可用。Openwrt 不可用。
 
 ```bash
 # 安装服务
@@ -66,6 +83,8 @@ mosdns service start
 mosdns service stop
 mosdns service uninstall
 ```
+
+---
 
 ## 关联项目
 
