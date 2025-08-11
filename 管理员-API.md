@@ -10,7 +10,7 @@
 
 插件 API 的入口为 `http://<api_addr>/plugins/<plugin_tag>`。
 
-参数取决于插件。
+参数取决于插件。目前自带插件仅 `reverse_lookup` 支持 API，用户可参考该插件开发。
 
 ## Prometheus Metrics API
 
