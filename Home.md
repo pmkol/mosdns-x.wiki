@@ -1,6 +1,6 @@
 # Mosdns-x Wiki
 
-版本: [v25.08.11](https://github.com/pmkol/mosdns-x/releases/tag/v25.08.11)
+版本: [v25.08.15](https://github.com/pmkol/mosdns-x/releases/tag/v25.08.15)
 
 ## 功能概述
 
@@ -82,6 +82,34 @@ mosdns service start
 # 卸载
 mosdns service stop
 mosdns service uninstall
+```
+
+### Docker 镜像升级
+
+Mosdns-x 不提供 Docker 镜像。不推荐通过 Docker 部署服务。
+
+Docker 用户可以升级 `mosdns:v4.5.3` 镜像内文件进行部署，升级前需要将 Mosdns-x 的二进制文件 `mosdns` 与配置文件 `config.yaml` 上传至宿主机工作目录，例如 `/opt/mosdns` 为工作目录绝对路径。
+
+```bash
+# 运行指定镜像 (示例: 宿主机监听 5553 端口，配置文件监听 53 端口)
+docker run -d --name mosdns -p 5553:53/udp -p 5553:53/tcp -v /opt/mosdns:/etc/mosdns irinesistiana/mosdns:v4.5.3
+
+# 升级镜像内文件 (示例: 二进制文件与配置文件已上传至 /opt/mosdns 目录)
+docker cp /opt/mosdns/mosdns mosdns:/usr/bin/mosdns
+
+# 重新启动镜像
+docker restart mosdns
+
+# 查看升级后版本
+docker exec mosdns mosdns version
+
+# 升级成功后删除位于宿主机的二进制文件
+rm -f /opt/mosdns/mosdns
+
+# 卸载镜像
+docker stop mosdns
+docker rm mosdns
+docker rmi irinesistiana/mosdns:v4.5.3
 ```
 
 ---
