@@ -32,6 +32,10 @@
 
 ## Changelog
 
+### [v25.09.03](https://github.com/pmkol/mosdns-x/releases/tag/v25.09.03)
+- fast_forward 优化使用 UDP 并发请求上游时的内存占用
+- query_summary 在日志信息中增加请求协议与域名（需开启该插件）
+
 ### [v25.08.20](https://github.com/pmkol/mosdns-x/releases/tag/v25.08.20)
 - 修复部分 Linux 系统中无法使用 Unix Domain Socket 监听的问题
 
