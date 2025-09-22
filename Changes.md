@@ -32,6 +32,13 @@
 
 ## Changelog
 
+### [v25.09.22](https://github.com/pmkol/mosdns-x/releases/tag/v25.09.22)
+- 增加 DoH 监听的兼容性，放宽 POST 请求的验证规则
+- 提升 DoT 监听的稳定性，重构 TCP 监听模块
+- 修复 Hosts 插件随机打乱IP顺序功能异常
+- 升级 Golang 至 1.25 版本
+- 升级依赖
+
 ### [v25.09.03](https://github.com/pmkol/mosdns-x/releases/tag/v25.09.03)
 - fast_forward 优化使用 UDP 并发请求上游时的内存占用
 - query_summary 在日志信息中增加请求协议与域名（需开启该插件）
