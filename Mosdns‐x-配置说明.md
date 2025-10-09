@@ -46,7 +46,7 @@ servers:
         proxy_protocol: false
         # DoT/DoH 使用 KTLS 内核级加密数据发送优化。需要 Linux Kernel 5.3+ ，必须确定系统支持后再启用该选项。
         kernel_tx: false
-        # DoT/DoH 使用 KTLS 内核级加密数据接收优化。需要 Linux Kernel 5.9+ ，开启可能会负优化，仅建议熟悉内核的用户使用。
+        # DoT/DoH 使用 KTLS 内核级加密数据接收优化。需要 Linux Kernel 5.9+ ，可能会负优化，仅建议熟悉内核的用户使用。
         kernel_rx: false
 
       - protocol: udp

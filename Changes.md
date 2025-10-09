@@ -32,6 +32,10 @@
 
 ## Changelog
 
+### [v25.10.08](https://github.com/pmkol/mosdns-x/releases/tag/v25.10.08)
+- 提升 DoH3 转发的稳定性
+- 升级依赖
+
 ### [v25.09.22](https://github.com/pmkol/mosdns-x/releases/tag/v25.09.22)
 - 增加 DoH 监听的兼容性，放宽 POST 请求的验证规则
 - 提升 DoT 监听的稳定性，重构 TCP 监听模块
