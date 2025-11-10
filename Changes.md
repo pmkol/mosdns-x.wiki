@@ -32,6 +32,10 @@
 
 ## Changelog
 
+### [v25.11.11](https://github.com/pmkol/mosdns-x/releases/tag/v25.11.11)
+- 增加 TLS 监听兼容性，启用全部安全加密套件与完整曲线支持
+- 升级依赖
+
 ### [v25.10.08](https://github.com/pmkol/mosdns-x/releases/tag/v25.10.08)
 - 提升 DoH3 转发的稳定性
 - 升级依赖
