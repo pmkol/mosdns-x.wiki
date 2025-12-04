@@ -32,6 +32,11 @@
 
 ## Changelog
 
+### [v25.12.05](https://github.com/pmkol/mosdns-x/releases/tag/v25.12.05)
+- 增加 DoH 转发的兼容性
+- 优化 GC 内存回收性能
+- 升级依赖
+
 ### [v25.11.11](https://github.com/pmkol/mosdns-x/releases/tag/v25.11.11)
 - 增加 TLS 监听兼容性，启用全部安全加密套件与完整曲线支持
 - 升级依赖
