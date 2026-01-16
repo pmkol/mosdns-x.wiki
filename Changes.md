@@ -32,6 +32,10 @@
 
 ## Changelog
 
+### [v26.01.17](https://github.com/pmkol/mosdns-x/releases/tag/v26.01.17)
+- 提升 SSL 证书自动重载的稳定性
+- 升级依赖
+
 ### [v25.12.05](https://github.com/pmkol/mosdns-x/releases/tag/v25.12.05)
 - 增加 DoH 转发的兼容性
 - 优化 GC 内存回收性能
