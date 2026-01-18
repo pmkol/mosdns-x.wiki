@@ -32,6 +32,10 @@
 
 ## Changelog
 
+### [v26.01.18](https://github.com/pmkol/mosdns-x/releases/tag/v26.01.18)
+- 修复 Golang 1.25.6 引起的 Quic 性能问题
+- 新增 \_no\_cname 插件，删除应答中的 CNAME 记录
+
 ### [v26.01.17](https://github.com/pmkol/mosdns-x/releases/tag/v26.01.17)
 - 提升 SSL 证书自动重载的稳定性
 - 升级依赖
