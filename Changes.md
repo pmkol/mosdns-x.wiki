@@ -32,6 +32,10 @@
 
 ## Changelog
 
+### [v26.04.09](https://github.com/pmkol/mosdns-x/releases/tag/v26.04.09)
+- 修复高负载下 fallback 触发的竞态崩溃问题
+- 升级依赖
+
 ### [v26.02.27](https://github.com/pmkol/mosdns-x/releases/tag/v26.02.27)
 - 修复 \_response\_valid\_answer 插件判断 CNAME 异常的问题
 - 修复 SSL 证书自动重载在长期运行情况下可能失效的问题

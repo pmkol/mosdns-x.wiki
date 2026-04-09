@@ -1,6 +1,6 @@
 # Mosdns-x Wiki
 
-版本: [v26.02.27](https://github.com/pmkol/mosdns-x/releases/tag/v26.02.27)
+版本: [v26.04.09](https://github.com/pmkol/mosdns-x/releases/tag/v26.04.09)
 
 ## 功能概述
 
