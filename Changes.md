@@ -32,6 +32,9 @@
 
 ## Changelog
 
+### [v26.04.20](https://github.com/pmkol/mosdns-x/releases/tag/v26.04.20)
+- 新增 \_answer\_shuffle 插件，随机打乱 A/AAAA 应答的 IP
+
 ### [v26.04.09](https://github.com/pmkol/mosdns-x/releases/tag/v26.04.09)
 - 修复高负载下 fallback 触发的竞态崩溃问题
 - 升级依赖
