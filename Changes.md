@@ -32,6 +32,11 @@
 
 ## Changelog
 
+### [v26.05.25](https://github.com/pmkol/mosdns-x/releases/tag/v26.05.25)
+- 新增 DoH3 底层的 HTTP/3 Trailer 验证机制 (RFC 9114)
+- 升级 Golang 至 1.26
+- 升级依赖
+
 ### [v26.04.20](https://github.com/pmkol/mosdns-x/releases/tag/v26.04.20)
 - 新增 \_answer\_shuffle 插件，随机打乱 A/AAAA 应答的 IP
 
